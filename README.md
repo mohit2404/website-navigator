@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WebNavigator
+
+**Navigate the Web from a Spreadsheet.**
+
+WebNavigator is a modern web application that allows you to upload a CSV or Excel file containing URLs and browse through them seamlessly in an embedded web viewer. Perfect for efficiently navigating through multiple websites from a single organized list.
+
+## Features
+
+- **Easy File Upload** - Drag and drop or click to upload CSV, Excel (.xlsx, .xls), or ODS files
+- **URL Navigation** - Browse through URLs from your spreadsheet one by one
+- **Sidebar Panel** - View all URLs with sheet and row information at a glance
+- **Navigation Controls** - Move between URLs with Previous/Next buttons
+- **Example CSV Download** - Get started quickly with a sample CSV template
+- **Advanced File Parsing** - Supports multiple sheets and custom row locations
+- **Modern UI** - Beautiful, responsive design with grid background effects
+
+## Screenshots
+
+### Upload Page
+
+![WebNavigator Upload Interface](public/0.png)
+_Clean interface to upload your spreadsheet with URLs_
+
+### Web Viewer - Normal View
+
+![WebNavigator Web Viewer](public/1.png)
+_Browse any website from your list with full embedded content_
+
+### Web Viewer - Sidebar Panel
+
+![WebNavigator with URLs List](public/2.png)
+_View all URLs organized by sheet and row number_
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+ and npm/pnpm/yarn
+
+### Installation
+
+1. Clone the repository:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/mohit2404/website-navigator.git
+cd website-navigator
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm install
+# or
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. Run the development server:
 
-## Learn More
+```bash
+pnpm dev
+# or
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Click **"Download Example CSV"** on the upload page to get a ready-to-use template!
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Tech Stack
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework**: [Next.js 16](https://nextjs.org/) - Modern React framework
+- **Language**: [TypeScript](https://www.typescriptlang.org/) - Type-safe JavaScript
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) - Utility-first CSS
+- **UI Components**: [Lucide React](https://lucide.dev/) - Beautiful SVG icons
+- **File Parsing**: [XLSX](https://sheetjs.com/) - Excel and CSV parsing
+- **Runtime**: Node.js + React 19
