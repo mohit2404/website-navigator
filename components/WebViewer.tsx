@@ -202,7 +202,7 @@ export default function WebViewer({ urls, fileName, onReset }: Props) {
         </div>
 
         {/* Sidebar — URL List */}
-        {!showSidebar && (
+        {showSidebar && (
           <aside className="w-72 shrink-0 flex flex-col overflow-hidden">
             <div className="flex items-center justify-between px-4 py-3 border-b border-muted/50">
               <div>
@@ -215,7 +215,7 @@ export default function WebViewer({ urls, fileName, onReset }: Props) {
                 onClick={() => setShowSidebar(false)}
                 className="p-2 cursor-pointer rounded-lg hover:bg-muted/10"
               >
-                <X className="soize-4" />
+                <X className="size-4" />
               </button>
             </div>
 
