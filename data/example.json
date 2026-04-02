@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://staybook.in",
+    "name": "staybook.in",
+    "row": 1,
+    "sheet": "Sheet1"
+  },
+  {
+    "url": "https://thrillofy.com",
+    "name": "thrillofy.com",
+    "row": 2,
+    "sheet": "Sheet1"
+  },
+  {
+    "url": "https://acomline.com",
+    "name": "acomline.com",
+    "row": 3,
+    "sheet": "Sheet1"
+  },
+  {
+    "url": "https://ljia.vercel.app",
+    "name": "ljia.vercel.app",
+    "row": 4,
+    "sheet": "Sheet1"
+  },
+  {
+    "url": "https://stonepedia.vercel.app",
+    "name": "stonepedia.vercel.app",
+    "row": 5,
+    "sheet": "Sheet1"
+  },
+  {
+    "url": "https://blackcoat-iota.vercel.app",
+    "name": "blackcoat-iota.vercel.app",
+    "row": 6,
+    "sheet": "Sheet1"
+  },
+  {
+    "url": "https://smtpiolt.vercel.app",
+    "name": "smtpiolt.vercel.app",
+    "row": 7,
+    "sheet": "Sheet1"
+  }
+]
