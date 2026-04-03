@@ -32,8 +32,8 @@ export default function Home() {
       <div
         className="absolute inset-0 -z-10"
         style={{
-          backgroundImage: `linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px)`,
-          backgroundSize: "60px 60px",
+          backgroundImage: `radial-gradient(circle at 2px 2px, rgba(249,237,214,0.07) 1.5px, transparent 0)`,
+          backgroundSize: "40px 40px",
         }}
       />
 
